@@ -1,0 +1,338 @@
+.a{
+    border: 6px solid black;
+}
+.b{
+    border: 5px solid orange;
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+.d{
+    border: 4px solid chartreuse;
+}
+.e{
+    border:3px solid darkorchid ;
+    text-align: center;
+}
+.ee{
+    border: 3px solid darkred;
+}
+.f{
+    border:2px solid seagreen
+}
+.ff{
+    border: 2px solid cornflowerblue;
+}
+.fff{
+    border: 2px solid purple;
+}
+.ffff{
+    border: 2px solid  palevioletred;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.w{
+    border: 6px solid aqua;
+}
+.g{
+    border: 4px solid chartreuse;
+    text-align: center;
+}
+.h{
+    display: grid;
+    grid-template-columns: 1fr  ;
+    grid-template-rows: 1fr  ;
+    border:3px solid darkorchid;
+}
+.hh{
+    border:3px solid darkred;
+    .slabo-27px-regular {
+  font-family: "Slabo 27px", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+}
+.hhh{
+    border: 2px solid seagreen;
+}
+.hhhh{
+    border: 2px solid cornflowerblue;
+}
+.hhhhh{
+    border: 2px solid purple;
+}
+.hhhhhh{
+    border: 2px solid palevioletred;
+}
+.i{
+    border: 4px solid chartreuse;
+     text-align: center;
+}
+.j{
+    border:3px solid darkorchid;
+    display: grid;
+    grid-template-columns: 1fr  ;
+    grid-template-rows: 1fr  ;
+}
+.jj{
+    border:3px solid darkred;
+}
+.jjj{
+    border: 2px solid seagreen;
+}
+.jjjj{
+    border: 2px solid cornflowerblue;
+}
+.k{
+     border: 4px solid chartreuse;
+     text-align: center;
+}
+.l{
+    border:3px solid darkorchid;
+    display: grid;
+    grid-template-columns: 1fr  ;
+    grid-template-rows: 1fr  ;
+}
+.ll{
+    border:3px solid darkred;
+}
+.lll{
+    border: 2px solid seagreen;
+}
+
+
+.lllll{
+   border: 2px solid purple; 
+}
+.llllll{
+   border: 2px solid palevioletred; 
+}
+.m{
+    border: 4px solid chartreuse;
+}
+.n{
+    border:3px solid darkorchid;
+}
+.nn{
+    border:3px solid darkred;
+}
+.nnn{
+    border: 2px solid seagreen;
+}
+.nnnn{
+    border: 2px solid cornflowerblue;
+}
+.o{
+     border: 4px solid chartreuse;
+}
+.p{
+     border:3px solid darkorchid;
+}
+.pp{
+    border:3px solid darkred;
+}
+.ppp{
+    border: 2px solid seagreen;
+}
+.pppp{
+    border: 2px solid cornflowerblue; 
+}
+.q{
+     border: 4px solid chartreuse;
+}
+.r{
+    border:3px solid darkorchid;
+}
+.rr{
+    border:3px solid darkred;
+}
+.rrr{
+   border: 2px solid seagreen; 
+}
+.rrrr{
+  border: 2px solid cornflowerblue; 
+}  
+.s{
+    border: 4px solid chartreuse;
+}
+
+.t{
+    border:3px solid darkorchid;
+}
+
+.tt{
+    border:3px solid darkred;
+}
+.ttt{
+    border: 2px solid seagreen;
+}
+.tttt{
+    border: 2px solid cornflowerblue;
+}
+.u{
+     border: 4px solid chartreuse;
+}
+.v{
+    border:3px solid darkorchid;
+}
+.vv{
+    border:3px solid darkred;
+}
+.vvv{
+    border: 2px solid seagreen;
+}
+
+.vvvv{
+     border: 2px solid cornflowerblue;
+}
+.pa{
+    max-width: 100%;
+    max-height: 100%;
+    padding: 10px;
+}
+.hola{
+    border:3px solid black;
+}
+.trueque{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 12px;
+}
+.maiz{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 12px;
+}
+.mama{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.toto{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 12px;
+}
+.totoli{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 12px;
+}
+.igle{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 12px;
+}
+.iglesia{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 12px;
+}
+.cerro{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 5px;
+    margin: 6px;
+}
+.venado{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 12px;
+}
+.tu{
+    width: 30%;
+    max-height: 60%;
+    padding: 7px;
+}
+.tunel{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 7px;
+}
+.ex{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 7px;
+}
+.exmu{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 7px;
+}
+.mu{
+    max-width: 40%;
+    max-height: 50%;
+    padding: 7px;
+}
+.cris{
+    width: 40%;
+    height: 60%;
+    padding: 7px;
+    gap: 20px;
+}
+.arco{
+    width: 40%;
+    height: 60%;
+    padding: 7px;
+    gap: 20px;
+}
+.chi{
+    width: 60%;
+    height: 65%;
+    padding: 7px;
+}
+.chin{
+    width: 60%;
+    height: 65%;
+    padding: 7px;
+}
+.chine{
+    width: 60%;
+    height: 65%;
+    padding: 7px;
+}
+.chinel{
+    width: 60%;
+    height: 65%;
+    padding: 7px;
+}
+.papa{
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+    justify-items: center;
+    margin-top: 20px;
+}
+.mai{
+     width: 40%;
+    height: 45%;
+    padding: 7px;
+    margin: 20px;
+}
+.ma{
+     width: 40%;
+    height: 45%;
+    padding: 7px;
+    margin: 20px;
+}
+.mu{
+     width: 60%;
+    height: 65%;
+    padding: 7px;
+    margin: 20px;
+}
+.mue{
+     width: 40%;
+    height: 45%;
+    padding: 7px;
+    margin: 20px;
+}
